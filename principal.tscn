@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://bb8laqa26b0se"]
+
+[ext_resource type="Script" uid="uid://dxcrr72i1f45b" path="res://principal.gd" id="1_tr6oq"]
+[ext_resource type="PackedScene" uid="uid://t2tpqdqn47nc" path="res://jeton.tscn" id="2_m7tbw"]
+
+[node name="Principal" type="Node2D" unique_id=1547769575]
+script = ExtResource("1_tr6oq")
+modele_jeton = ExtResource("2_m7tbw")
+
+[node name="Button" type="Button" parent="." unique_id=2029160803]
+offset_left = 202.0
+offset_top = 462.0
+offset_right = 317.0
+offset_bottom = 512.0
+text = "FORGER !"
+
+[node name="Timer" type="Timer" parent="." unique_id=1977461211]
+autostart = true
+
+[node name="BoutonAchat" type="Button" parent="." unique_id=297873228]
+offset_left = 59.0
+offset_top = 550.0
+offset_right = 218.0
+offset_bottom = 581.0
+text = "Acheter Jeton (10 $)
+"
+
+[node name="Label" type="Label" parent="." unique_id=784731514]
+offset_left = 190.0
+offset_top = 338.0
+offset_right = 249.0
+offset_bottom = 361.0
+
+[node name="BoutonBoost" type="Button" parent="." unique_id=956879170]
+offset_left = 286.0
+offset_top = 550.0
+offset_right = 426.0
+offset_bottom = 581.0
+
+[node name="BoutonPrestige" type="Button" parent="." unique_id=1217456445]
+offset_left = 153.0
+offset_top = 417.0
+offset_right = 373.0
+offset_bottom = 448.0
+text = "Voyage Temporel (Prestige)"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="BoutonAchat" to="." method="_on_bouton_achat_pressed"]
+[connection signal="pressed" from="BoutonBoost" to="." method="_on_bouton_boost_pressed"]
+[connection signal="pressed" from="BoutonPrestige" to="." method="_on_bouton_prestige_pressed"]

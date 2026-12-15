@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://t2tpqdqn47nc"]
+
+[ext_resource type="Texture2D" uid="uid://x4nix6ix2mum" path="res://icon.svg" id="1_qoedm"]
+[ext_resource type="Script" uid="uid://dc2j4i62wi4yx" path="res://jeton.gd" id="1_sbllb"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6lv0v"]
+size = Vector2(131, 129)
+
+[node name="Jeton" type="Area2D" unique_id=1940456064]
+script = ExtResource("1_sbllb")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=664380200]
+texture = ExtResource("1_qoedm")
+
+[node name="Label" type="Label" parent="." unique_id=809723159]
+offset_left = -29.0
+offset_top = -92.0
+offset_right = 15.0
+offset_bottom = -69.0
+text = "Niv. 1"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2091981834]
+shape = SubResource("RectangleShape2D_6lv0v")

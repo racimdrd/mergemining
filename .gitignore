@@ -1,0 +1,17 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+/ios/
+
+# Exports et binaires compilés
+*.apk
+*.aab
+*.ipa
+
+# Clés de signature et secrets
+*.keystore
+*.jks
+.env
+
+# Système macOS
+.DS_Store
